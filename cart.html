@@ -1,491 +1,142 @@
 <!doctype html>
 <html lang="en">
-
-<!-- Mirrored from https://theme-crazy.com/themeforest-html/sereniva/cart.html by HTTrack Website Copier/3.x [XR&CO], Thu, 10 Dec 2026 10:27:42 GMT -->
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>Cart | Sereniva — Spa &amp; Wellness HTML Template</title>
-    <meta name="description" content="Your cart.">
-    <meta name="author" content="Sereniva">
-    <link rel="icon" type="image/png" href="images/logo.png">
-    <!-- Google Fonts -->
+    <title>Your Cart | L2L Salon, Spa &amp; Institute</title>
+    <meta name="description" content="Review the L2L products in your cart and send your order request on WhatsApp.">
+    <meta name="author" content="L2L Salon, Spa & Institute">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Your Cart | L2L Salon, Spa &amp; Institute">
+    <meta property="og:description" content="Review the L2L products in your cart and send your order request on WhatsApp.">
+    <meta property="og:site_name" content="L2L Salon, Spa & Institute">
+    <meta name="theme-color" content="#7A8A6E">
+    <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com/">
     <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=Italianno&amp;display=swap" rel="stylesheet">
-    <!-- Bootstrap 5.3 -->
-    <link rel="stylesheet" href="../../../cdn.jsdelivr.net/npm/bootstrap%405.3.3/dist/css/bootstrap.min.css">
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="../../../cdn.jsdelivr.net/npm/bootstrap-icons%401.11.3/font/bootstrap-icons.min.css">
-    <!-- Swiper -->
-    <link rel="stylesheet" href="../../../cdn.jsdelivr.net/npm/swiper%4011/swiper-bundle.min.css">
-    <!-- AOS -->
-    <link rel="stylesheet" href="../../../unpkg.com/aos%402.3.4/dist/aos.css">
-    <!-- GLightbox -->
-    <link rel="stylesheet" href="../../../cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
-    <!-- Template CSS -->
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/vendor/aos/aos.css">
+    <link rel="stylesheet" href="assets/vendor/glightbox/glightbox.min.css">
     <link rel="stylesheet" href="css/style.css">
+    <meta name="robots" content="noindex">
 </head>
-<body class="page-shop">
-    <!-- Preloader -->
-    <div class="preloader" aria-hidden="true">
-        <div class="preloader-spinner"></div>
-    </div>
-    <!-- Top bar -->
+<body class="page-shop page-cart">
+    <div class="preloader" aria-hidden="true"><div class="preloader-spinner"></div></div>
     <div class="topbar d-none d-md-block">
         <div class="container">
             <div class="d-flex justify-content-between align-items-center">
                 <div class="topbar-info">
-                    <span>
-                        <i class="bi bi-geo-alt"></i> 24 Lavender Avenue, New York </span>
-                    <span>
-                        <i class="bi bi-telephone"></i> +1 (212) 555-0142 </span>
-                    <span>
-                        <i class="bi bi-clock"></i> Mon – Sun: 9:00 – 21:00 </span>
+                    <span><i class="bi bi-geo-alt"></i> PMT Chowk, Bhosari, Pune – 411039</span>
+                    <span><i class="bi bi-telephone"></i> <a href="tel:+919054010707">9054010707</a> / <a href="tel:+919226452380">9226452380</a></span>
+                    <span class="d-none d-lg-inline"><i class="bi bi-envelope"></i> <a href="mailto:L2Linstitute6@gmail.com">L2Linstitute6@gmail.com</a></span>
                 </div>
                 <div class="topbar-social">
-                    <a href="#" aria-label="Facebook">
-                        <i class="bi bi-facebook"></i>
-                    </a>
-                    <a href="#" aria-label="Instagram">
-                        <i class="bi bi-instagram"></i>
-                    </a>
-                    <a href="#" aria-label="Pinterest">
-                        <i class="bi bi-pinterest"></i>
-                    </a>
-                    <a href="#" aria-label="YouTube">
-                        <i class="bi bi-youtube"></i>
-                    </a>
+                    <a href="https://wa.me/919054010707?text=Hello%20L2L%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                    <a href="https://www.instagram.com/cosmetology.pune/" target="_blank" rel="noopener" aria-label="Instagram @cosmetology.pune"><i class="bi bi-instagram"></i></a>
                 </div>
             </div>
         </div>
     </div>
-    <!-- Header -->
     <header class="site-header has-topbar header-on-dark">
         <div class="container">
             <div class="header-inner">
-                <a href="index.html" class="site-logo">
-                    <img src="images/logo.png" alt="Sereniva">
+                <a href="index.html" class="site-logo" aria-label="L2L Salon, Spa & Institute – Home">
+                    <img class="logo-dark" src="images/logo-dark.png" alt="L2L Salon, Spa & Institute" width="431" height="257">
+                    <img class="logo-light" src="images/logo-light.png" alt="" width="431" height="257" aria-hidden="true">
                 </a>
-                <nav class="main-nav" aria-label="Primary">
-                    <ul class="nav-list">
-                        <li class="has-submenu">
-                            <a href="index.html" class="nav-link">Home</a>
-                            <ul class="submenu">
-                                <li>
-                                    <a href="index.html">Home — Slider</a>
-                                </li>
-                                <li>
-                                    <a href="home-2.html">Home — Minimal</a>
-                                </li>
-                                <li>
-                                    <a href="home-3.html">Home — Boxed</a>
-                                </li>
-                            </ul>
-                        </li>
-                        <li class="has-submenu">
-                            <a href="about.html" class="nav-link">Pages</a>
-                            <ul class="submenu">
-                                <li>
-                                    <a href="about.html">About Us</a>
-                                </li>
-                                <li>
-                                    <a href="team.html">Our Team</a>
-                                </li>
-                                <li>
-                                    <a href="pricing.html">Pricing</a>
-                                </li>
-                                <li>
-                                    <a href="gallery.html">Gallery</a>
-                                </li>
-                                <li>
-                                    <a href="booking.html">Booking</a>
-                                </li>
-                                <li>
-                                    <a href="404.html">404 Page</a>
-                                </li>
-                            </ul>
-                        </li>
-                        <li class="has-submenu">
-                            <a href="services.html" class="nav-link">Services</a>
-                            <ul class="submenu">
-                                <li>
-                                    <a href="services.html">All Services</a>
-                                </li>
-                                <li>
-                                    <a href="service-detail.html">Service Detail</a>
-                                </li>
-                            </ul>
-                        </li>
-                        <li class="has-submenu">
-                            <a href="shop.html" class="nav-link active">Shop</a>
-                            <ul class="submenu">
-                                <li>
-                                    <a href="shop.html">Shop Grid</a>
-                                </li>
-                                <li>
-                                    <a href="product-detail.html">Product Detail</a>
-                                </li>
-                                <li>
-                                    <a href="cart.html">Cart</a>
-                                </li>
-                                <li>
-                                    <a href="checkout.html">Checkout</a>
-                                </li>
-                            </ul>
-                        </li>
-                        <li class="has-submenu">
-                            <a href="blog.html" class="nav-link">Blog</a>
-                            <ul class="submenu">
-                                <li>
-                                    <a href="blog.html">Blog Grid</a>
-                                </li>
-                                <li>
-                                    <a href="blog-detail.html">Blog Detail</a>
-                                </li>
-                            </ul>
-                        </li>
-                        <li>
-                            <a href="contact.html" class="nav-link">Contact</a>
-                        </li>
-                    </ul>
-                </nav>
+                <nav class="main-nav" aria-label="Primary"><ul class="nav-list"><li><a href="index.html" class="nav-link">Home</a></li><li><a href="about.html" class="nav-link">About Us</a></li><li><a href="courses.html" class="nav-link">Courses</a></li><li><a href="salon-spa.html" class="nav-link">Salon &amp; Spa</a></li><li><a href="products.html" class="nav-link">Products</a></li><li><a href="gallery.html" class="nav-link">Gallery</a></li><li><a href="contact.html" class="nav-link">Contact</a></li></ul></nav>
                 <div class="header-actions">
-                    <button class="icon-btn d-none d-lg-inline-flex" aria-label="Search">
-                        <i class="bi bi-search"></i>
-                    </button>
-                    <a href="cart.html" class="icon-btn" aria-label="Cart">
-                        <i class="bi bi-bag"></i>
-                        <span class="badge-count">2</span>
-                    </a>
-                    <a href="booking.html" class="btn btn-gold btn-sm btn-book d-none d-lg-inline-flex">Book Now</a>
-                    <button class="menu-toggle" aria-label="Open menu" aria-controls="mobileMenu">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </button>
+                    <a href="admin-login.html" class="icon-btn" aria-label="Admin Login" title="Admin Login"><i class="bi bi-person-circle"></i></a>
+                    <a href="cart.html" class="icon-btn" aria-label="Cart"><i class="bi bi-bag"></i><span class="badge-count cart-count" style="display:none">0</span></a>
+                    <a href="https://wa.me/919054010707?text=Hello%20L2L%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener" class="btn btn-gold btn-sm btn-book d-none d-xl-inline-flex">Enquire Now</a>
+                    <button class="menu-toggle" aria-label="Open menu" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
                 </div>
             </div>
         </div>
     </header>
-    <!-- Mobile menu -->
     <div class="mobile-menu-overlay" aria-hidden="true"></div>
     <aside class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
         <div class="mobile-menu-head">
-            <a href="index.html" class="site-logo">
-                <img src="images/logo.png" alt="Sereniva">
-            </a>
-            <button class="mobile-menu-close" aria-label="Close menu">
-                <i class="bi bi-x-lg"></i>
-            </button>
+            <a href="index.html" class="site-logo"><img src="images/logo-dark.png" alt="L2L Salon, Spa & Institute" width="431" height="257"></a>
+            <button class="mobile-menu-close" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
         </div>
-        <ul class="mobile-nav">
-            <li>
-                <div class="submenu-toggle">
-                    <a href="#">Home</a>
-                    <span class="icon">+</span>
-                </div>
-                <ul class="mobile-submenu">
-                    <li>
-                        <a href="index.html">Home — Slider</a>
-                    </li>
-                    <li>
-                        <a href="home-2.html">Home — Minimal</a>
-                    </li>
-                    <li>
-                        <a href="home-3.html">Home — Boxed</a>
-                    </li>
-                </ul>
-            </li>
-            <li>
-                <div class="submenu-toggle">
-                    <a href="#">Pages</a>
-                    <span class="icon">+</span>
-                </div>
-                <ul class="mobile-submenu">
-                    <li>
-                        <a href="about.html">About Us</a>
-                    </li>
-                    <li>
-                        <a href="team.html">Our Team</a>
-                    </li>
-                    <li>
-                        <a href="pricing.html">Pricing</a>
-                    </li>
-                    <li>
-                        <a href="gallery.html">Gallery</a>
-                    </li>
-                    <li>
-                        <a href="booking.html">Booking</a>
-                    </li>
-                    <li>
-                        <a href="404.html">404 Page</a>
-                    </li>
-                </ul>
-            </li>
-            <li>
-                <div class="submenu-toggle">
-                    <a href="#">Services</a>
-                    <span class="icon">+</span>
-                </div>
-                <ul class="mobile-submenu">
-                    <li>
-                        <a href="services.html">All Services</a>
-                    </li>
-                    <li>
-                        <a href="service-detail.html">Service Detail</a>
-                    </li>
-                </ul>
-            </li>
-            <li>
-                <div class="submenu-toggle">
-                    <a href="#">Shop</a>
-                    <span class="icon">+</span>
-                </div>
-                <ul class="mobile-submenu">
-                    <li>
-                        <a href="shop.html">Shop Grid</a>
-                    </li>
-                    <li>
-                        <a href="product-detail.html">Product Detail</a>
-                    </li>
-                    <li>
-                        <a href="cart.html">Cart</a>
-                    </li>
-                    <li>
-                        <a href="checkout.html">Checkout</a>
-                    </li>
-                </ul>
-            </li>
-            <li>
-                <div class="submenu-toggle">
-                    <a href="#">Blog</a>
-                    <span class="icon">+</span>
-                </div>
-                <ul class="mobile-submenu">
-                    <li>
-                        <a href="blog.html">Blog Grid</a>
-                    </li>
-                    <li>
-                        <a href="blog-detail.html">Blog Detail</a>
-                    </li>
-                </ul>
-            </li>
-            <li>
-                <a href="contact.html">Contact</a>
-            </li>
-        </ul>
+        <ul class="mobile-nav"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="courses.html">Courses</a></li><li><a href="salon-spa.html">Salon &amp; Spa</a></li><li><a href="products.html">Products</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li><li><a href="cart.html"><i class="bi bi-bag"></i> Cart <span class="cart-count-inline"></span></a></li></ul>
         <div class="mobile-contact">
-            <p>
-                <i class="bi bi-geo-alt"></i> 24 Lavender Avenue, New York
-            </p>
-            <p>
-                <i class="bi bi-telephone"></i> +1 (212) 555-0142
-            </p>
-            <p>
-                <i class="bi bi-envelope"></i> hello@sereniva.com
-            </p>
-            <div class="mobile-social">
-                <a href="#" aria-label="Facebook">
-                    <i class="bi bi-facebook"></i>
-                </a>
-                <a href="#" aria-label="Instagram">
-                    <i class="bi bi-instagram"></i>
-                </a>
-                <a href="#" aria-label="Pinterest">
-                    <i class="bi bi-pinterest"></i>
-                </a>
-                <a href="#" aria-label="YouTube">
-                    <i class="bi bi-youtube"></i>
-                </a>
-            </div>
+            <p><i class="bi bi-geo-alt"></i> PMT Chowk, Bhosari, Pune – 411039</p>
+            <p><i class="bi bi-telephone"></i> <a href="tel:+919054010707">9054010707</a> / <a href="tel:+919226452380">9226452380</a></p>
+            <p><i class="bi bi-envelope"></i> <a href="mailto:L2Linstitute6@gmail.com">L2Linstitute6@gmail.com</a></p>
+            <a href="https://wa.me/919054010707?text=Hello%20L2L%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener" class="btn btn-gold btn-sm mt-2"><i class="bi bi-whatsapp"></i> Enquire on WhatsApp</a>
+            <div class="social-icons"><a href="https://wa.me/919054010707?text=Hello%20L2L%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><i class="bi bi-whatsapp"></i></a><a title="Instagram" href="https://www.instagram.com/cosmetology.pune/" target="_blank" rel="noopener" aria-label="Instagram @cosmetology.pune"><i class="bi bi-instagram"></i></a></div>
         </div>
     </aside>
-    <!-- Page header -->
-    <section class="page-header has-image" style="background-image:url('images/slider/slide-1.jpg');">
-        <div class="container">
-            <h1 class="page-title">Shopping Cart</h1>
-            <ol class="breadcrumb">
-                <li class="breadcrumb-item">
-                    <a href="index.html">Home</a>
-                </li>
-                <li class="breadcrumb-item">
-                    <a href="shop.html">Shop</a>
-                </li>
-                <li class="breadcrumb-item active">Cart</li>
-            </ol>
-        </div>
+    <section class="page-header has-image" style="background-image:url('images/l2l/header-products.webp');">
+        <div class="container"><h1 class="page-title">Your Cart</h1><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item"><a href="products.html">Products</a></li><li class="breadcrumb-item active" aria-current="page">Cart</li></ol></div>
     </section>
     <section class="section">
         <div class="container">
-            <div class="row g-5">
+            <div id="cartEmpty" class="text-center py-5" hidden>
+                <i class="bi bi-bag" style="font-size:3rem;color:#B89460;"></i>
+                <h2 class="mt-3"><em>Your cart is empty</em></h2>
+                <p>Browse our products and add what you like.</p>
+                <a href="products.html" class="btn btn-primary">Shop Products</a>
+            </div>
+            <div id="cartFull" class="row g-5" hidden>
                 <div class="col-lg-8">
                     <div class="table-responsive">
                         <table class="table align-middle">
-                            <thead>
-                                <tr style="border-bottom:1px solid #E5DFD3;">
-                                    <th>Product</th>
-                                    <th>Price</th>
-                                    <th>Qty</th>
-                                    <th>Total</th>
-                                    <th></th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>
-                                        <div class="d-flex gap-3 align-items-center">
-                                            <img src="images/shop/shop-1.jpg" alt="" style="width:80px;height:80px;object-fit:cover;">
-                                            <span>Hydrating Botanical Serum</span>
-                                        </div>
-                                    </td>
-                                    <td>$48</td>
-                                    <td>
-                                        <input type="number" value="1" class="form-control" style="width:70px;">
-                                    </td>
-                                    <td>$48</td>
-                                    <td>
-                                        <button class="icon-btn">
-                                            <i class="bi bi-x-lg"></i>
-                                        </button>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <div class="d-flex gap-3 align-items-center">
-                                            <img src="images/shop/shop-4.jpg" alt="" style="width:80px;height:80px;object-fit:cover;">
-                                            <span>Soy Sanctuary Candle</span>
-                                        </div>
-                                    </td>
-                                    <td>$36</td>
-                                    <td>
-                                        <input type="number" value="2" class="form-control" style="width:70px;">
-                                    </td>
-                                    <td>$72</td>
-                                    <td>
-                                        <button class="icon-btn">
-                                            <i class="bi bi-x-lg"></i>
-                                        </button>
-                                    </td>
-                                </tr>
-                            </tbody>
+                            <thead><tr style="border-bottom:1px solid #E5DFD3;"><th>Product</th><th>Qty</th><th><span class="visually-hidden">Remove</span></th></tr></thead>
+                            <tbody id="cartBody"></tbody>
                         </table>
                     </div>
+                    <a href="products.html" class="btn-link-arrow"><i class="bi bi-arrow-left"></i> Continue Shopping</a>
                 </div>
                 <aside class="col-lg-4">
                     <div class="bg-sand p-4">
                         <h2><em>Order Summary</em></h2>
-                        <div class="d-flex justify-content-between py-2">
-                            <span>Subtotal</span>
-                            <strong>$120</strong>
-                        </div>
-                        <div class="d-flex justify-content-between py-2">
-                            <span>Shipping</span>
-                            <strong>$8</strong>
-                        </div>
+                        <div class="d-flex justify-content-between py-2"><span>Items</span><strong id="cartItems">0</strong></div>
                         <hr>
-                        <div class="d-flex justify-content-between py-2">
-                            <strong>Total</strong>
-                            <strong style="color:#7A8A6E;font-size:1.4rem;font-family:'Cormorant Garamond';">$128</strong>
-                        </div>
+                        <p class="small mb-0">Prices are not listed online. Price, availability and delivery will be confirmed with you on WhatsApp.</p>
                         <a href="checkout.html" class="btn btn-primary w-100 mt-3">Proceed to Checkout</a>
                     </div>
                 </aside>
             </div>
         </div>
     </section>
-    <!-- Footer -->
     <footer class="site-footer">
         <div class="container">
             <div class="row g-5">
                 <div class="col-lg-4 col-md-6 footer-about">
-                    <a href="index.html" class="footer-logo">
-                        <img src="images/logo-light.png" alt="Sereniva">
-                    </a>
-                    <p>Sereniva is a sanctuary for the senses. We blend ancient holistic rituals with contemporary wellness science to restore balance to body and mind.</p>
-                    <div class="footer-social">
-                        <a href="#" aria-label="Facebook">
-                            <i class="bi bi-facebook"></i>
-                        </a>
-                        <a href="#" aria-label="Instagram">
-                            <i class="bi bi-instagram"></i>
-                        </a>
-                        <a href="#" aria-label="Pinterest">
-                            <i class="bi bi-pinterest"></i>
-                        </a>
-                        <a href="#" aria-label="YouTube">
-                            <i class="bi bi-youtube"></i>
-                        </a>
-                    </div>
+                    <a href="index.html" class="footer-logo"><img src="images/logo-light.png" alt="L2L Salon, Spa & Institute" width="431" height="257" loading="lazy"></a>
+                    <p>L2L Skin Cosmetology Academy is a professional training institute offering quality education and advanced practical training in skin cosmetology and skincare.</p>
+                    <p class="mb-0"><em>Smarter Education for Modern Skin Professionals.</em></p>
                 </div>
-                <div class="col-lg-2 col-md-6">
-                    <h3>Explore</h3>
-                    <ul class="footer-links">
-                        <li>
-                            <a href="about.html">About Us</a>
-                        </li>
-                        <li>
-                            <a href="services.html">Services</a>
-                        </li>
-                        <li>
-                            <a href="team.html">Therapists</a>
-                        </li>
-                        <li>
-                            <a href="pricing.html">Pricing</a>
-                        </li>
-                        <li>
-                            <a href="blog.html">Journal</a>
-                        </li>
-                    </ul>
-                </div>
+                <div class="col-lg-2 col-md-6"><h3>Explore</h3><ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="courses.html">Courses</a></li><li><a href="salon-spa.html">Salon &amp; Spa</a></li><li><a href="products.html">Products</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
                 <div class="col-lg-3 col-md-6">
                     <h3>Visit</h3>
                     <ul class="footer-contact">
-                        <li>
-                            <i class="bi bi-geo-alt"></i>
-                            <span>24 Lavender Avenue <br>New York, NY 10013 </span>
-                        </li>
-                        <li>
-                            <i class="bi bi-telephone"></i>
-                            <span>+1 (212) 555-0142</span>
-                        </li>
-                        <li>
-                            <i class="bi bi-envelope"></i>
-                            <span>hello@sereniva.com</span>
-                        </li>
-                        <li>
-                            <i class="bi bi-clock"></i>
-                            <span>Mon – Sun · 9 AM – 9 PM</span>
-                        </li>
+                        <li><i class="bi bi-geo-alt"></i><span>PMT Chowk, Near Maruti Mandir,<br>Bhosari, Pune – 411039,<br>Maharashtra, India</span></li>
+                        <li><i class="bi bi-telephone"></i><span><a href="tel:+919054010707">9054010707</a><br><a href="tel:+919226452380">9226452380</a></span></li>
+                        <li><i class="bi bi-envelope"></i><span><a href="mailto:L2Linstitute6@gmail.com">L2Linstitute6@gmail.com</a></span></li>
                     </ul>
                 </div>
-                <div class="col-lg-3 col-md-6 footer-newsletter">
-                    <h3>Newsletter</h3>
-                    <p>Subscribe for seasonal rituals, special offers and quiet inspiration.</p>
-                    <form class="newsletter-form" onsubmit="event.preventDefault(); this.reset(); alert('Thank you for subscribing!');">
-                        <label for="newsletterEmail" class="visually-hidden">Email</label>
-                        <input id="newsletterEmail" type="email" placeholder="Your email" required>
-                        <button type="submit" aria-label="Subscribe">
-                            <i class="bi bi-arrow-right"></i>
-                        </button>
-                    </form>
+                <div class="col-lg-3 col-md-6">
+                    <h3>Enquire</h3>
+                    <p>Message us on WhatsApp for course and product enquiries, or follow us on Instagram.</p>
+                    <div class="social-icons"><a href="https://wa.me/919054010707?text=Hello%20L2L%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><i class="bi bi-whatsapp"></i></a><a title="Instagram" href="https://www.instagram.com/cosmetology.pune/" target="_blank" rel="noopener" aria-label="Instagram @cosmetology.pune"><i class="bi bi-instagram"></i></a></div>
                 </div>
             </div>
-            <div class="footer-bottom"> ©2026 Sereniva HTML Template. Crafted with care. All rights reserved. </div>
+            <div class="footer-bottom">© 2026 L2L Salon, Spa & Institute. All rights reserved.</div>
         </div>
     </footer>
-    <!-- Back to top -->
-    <button class="back-to-top" aria-label="Back to top">
-        <i class="bi bi-arrow-up"></i>
-    </button>
-    <!-- Scripts -->
-    <script src="../../../cdn.jsdelivr.net/npm/bootstrap%405.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="../../../cdn.jsdelivr.net/npm/swiper%4011/swiper-bundle.min.js"></script>
-    <script src="../../../unpkg.com/aos%402.3.4/dist/aos.js"></script>
-    <script src="../../../cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+    <button class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+    <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/glightbox/glightbox.min.js"></script>
     <script src="js/main.js"></script>
 </body>
-
-<!-- Mirrored from https://theme-crazy.com/themeforest-html/sereniva/cart.html by HTTrack Website Copier/3.x [XR&CO], Thu, 10 Dec 2026 10:27:42 GMT -->
 </html>

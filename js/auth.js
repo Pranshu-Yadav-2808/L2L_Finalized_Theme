@@ -66,14 +66,18 @@
   });
   // Show / hide password
   card.querySelectorAll('[data-toggle-pass]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var inp = btn.parentNode.querySelector('input'), vis = inp.type === 'password';
-      inp.type = vis ? 'text' : 'password';
-      btn.setAttribute('aria-pressed', vis); btn.setAttribute('aria-label', vis ? 'Hide password' : 'Show password');
-      btn.firstElementChild.className = 'bi ' + (vis ? 'bi-eye' : 'bi-eye-slash');
-    });
+    btn.addEventListener('click',
+      function () {
+        var inp = btn.parentNode.querySelector('input'), vis = inp.type === 'password';
+        inp.type = vis ? 'text' : 'password';
+        btn.setAttribute('aria-pressed', vis); btn.setAttribute('aria-label', vis ? 'Hide password' : 'Show password');
+        btn.firstElementChild.className = 'bi ' + (vis ? 'bi-eye' : 'bi-eye-slash');
+      });
   });
-  card.querySelectorAll('[data-rule]').forEach(function (i) { i.addEventListener('input', function () { if (i.classList.contains('is-invalid')) { setErr(i, ''); } }); });
+  card.querySelectorAll('[data-rule]').forEach(function (i) {
+    i.addEventListener('input',
+      function () { if (i.classList.contains('is-invalid')) { setErr(i, ''); } });
+  });
 
   loginForm.addEventListener('submit', function (e) {
     e.preventDefault();
@@ -81,8 +85,11 @@
     busy(loginForm, true); notice('');
     api('api/login.php', { email: document.getElementById('lg-email').value.trim(), password: document.getElementById('lg-pass').value, remember: document.getElementById('lg-remember').checked })
       .then(function (r) {
-        if (!r.ok) { return fail(loginForm, r); }
-        notice(r.message, 'success'); setTimeout(function () { location.href = next; }, 1200);
+        if (!r.ok) {
+          return fail(loginForm, r);
+        }
+        notice(r.message, 'success');
+        setTimeout(function () { location.href = next; }, 1200);
       }).catch(netFail(loginForm));
   });
 

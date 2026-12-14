@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>My Dashboard | L2L Salon, Spa &amp; Institute</title>
+    <meta name="description" content="Student dashboard for L2L Salon, Spa &amp; Institute.">
+    <meta name="author" content="L2L Salon, Spa & Institute">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="My Dashboard | L2L Salon, Spa &amp; Institute">
+    <meta property="og:description" content="Student dashboard for L2L Salon, Spa &amp; Institute.">
+    <meta property="og:site_name" content="L2L Salon, Spa & Institute">
+    <meta name="theme-color" content="#7A8A6E">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=Italianno&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/vendor/aos/aos.css">
+    <link rel="stylesheet" href="assets/vendor/glightbox/glightbox.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="page-dash">
+    <div class="preloader" aria-hidden="true"><div class="preloader-spinner"></div></div>
+    <header class="dash-top">
+        <div class="dash-brand"><button type="button" class="dash-burger" id="navToggle" aria-label="Open menu"><i class="bi bi-list"></i></button><a href="index.html" class="auth-logo" aria-label="L2L – Home"><img src="images/logo-dark.png" alt="L2L Salon, Spa &amp; Institute" width="431" height="257"></a></div>
+        <div class="dropdown">
+            <button type="button" class="dash-user" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Student profile"><span class="dash-avatar" id="dAvatar">S</span><span class="dash-uname" id="dName">Student</span><i class="bi bi-chevron-down"></i></button>
+            <div class="dropdown-menu dropdown-menu-end dash-profile">
+                <div class="dash-profile-head"><span class="dash-avatar dash-avatar-md" id="dAvatar2">S</span><div><strong id="dpName">Student</strong><span id="dpEmail"></span></div></div>
+                <ul class="dash-menu">
+                    <li><button type="button" data-tab="profile"><i class="bi bi-person"></i> My Profile</button></li>
+                    <li><button type="button" data-tab="courses"><i class="bi bi-journal-bookmark"></i> My Courses</button></li>
+                    <li><button type="button" data-bs-toggle="modal" data-bs-target="#pwModal"><i class="bi bi-key"></i> Change Password</button></li>
+                </ul>
+                <a class="btn btn-primary w-100" href="login.html" id="logoutLink"><i class="bi bi-box-arrow-left"></i> Logout</a><!-- BACKEND: call logout, then go to login.html -->
+            </div>
+        </div>
+    </header>
+    <div class="dash-layout">
+        <nav class="dash-nav" id="dashNav" aria-label="Student dashboard">
+            <div class="dash-group"><h3>Main</h3>
+                <button type="button" class="active" data-tab="dashboard"><i class="bi bi-grid-1x2-fill"></i><span>Dashboard</span></button>
+            </div>
+            <div class="dash-group"><h3>Learning</h3>
+                <button type="button" data-tab="courses"><i class="bi bi-journal-bookmark-fill"></i><span>My Courses</span></button>
+                <button type="button" data-tab="progress"><i class="bi bi-graph-up-arrow"></i><span>Course Progress</span></button>
+                <button type="button" data-tab="live"><i class="bi bi-camera-video-fill"></i><span>Live Classes</span></button>
+                <button type="button" data-tab="recorded"><i class="bi bi-play-circle-fill"></i><span>Recordings</span></button>
+                <button type="button" data-tab="assignments"><i class="bi bi-clipboard-check-fill"></i><span>Assignments</span></button>
+                <button type="button" data-tab="quizzes"><i class="bi bi-patch-question-fill"></i><span>Quizzes</span></button>
+                <button type="button" data-tab="certificates"><i class="bi bi-award-fill"></i><span>Certificates</span></button>
+                <button type="button" data-tab="material"><i class="bi bi-folder-fill"></i><span>Study Material</span></button>
+                <a href="courses.html"><i class="bi bi-plus-circle-fill"></i><span>Browse Courses</span></a>
+            </div>
+            <div class="dash-group"><h3>Community</h3>
+                <button type="button" data-tab="announcements"><i class="bi bi-megaphone-fill"></i><span>Announcements</span></button>
+                <a href="https://wa.me/919054010707?text=Hello%20L2L%2C%20I%20need%20help%20with%20my%20student%20dashboard." target="_blank" rel="noopener"><i class="bi bi-chat-dots-fill"></i><span>Help &amp; Support</span></a>
+            </div>
+        </nav>
+        <div class="dash-overlay" id="navOverlay"></div>
+        <main class="dash-main">
+            <div class="alert alert-success" id="dWelcome" role="status" hidden></div>
+            <section data-panel="dashboard">
+                <h1 class="dash-h1">Welcome back, <em id="dName2">Student</em></h1>
+                <div class="row g-3 mb-4" id="dStats"></div>
+                <h2 class="dash-h2">Continue Learning</h2>
+                <div class="row g-4 mb-4" id="dCont"></div>
+                <h2 class="dash-h2">Upcoming Classes</h2>
+                <div id="dNext"></div>
+            </section>
+            <section data-panel="courses" hidden><h2 class="dash-h2">My Courses</h2><div class="row g-4" id="dCourses"></div></section>
+            <section data-panel="progress" hidden><h2 class="dash-h2">Course Progress</h2><div id="dProg"></div></section>
+            <section data-panel="assignments" hidden><h2 class="dash-h2">Assignments</h2><div id="dAsg"></div></section>
+            <section data-panel="quizzes" hidden><h2 class="dash-h2">Quizzes</h2><div id="dQuiz"></div></section>
+            <section data-panel="certificates" hidden><h2 class="dash-h2">Certificates</h2><div id="dCert"></div></section>
+            <section data-panel="material" hidden><h2 class="dash-h2">Study Material</h2><div id="dMat"></div></section>
+            <section data-panel="announcements" hidden><h2 class="dash-h2">Announcements</h2><div id="dAnn"></div></section>
+            <section data-panel="profile" hidden>
+                <h2 class="dash-h2">My Profile</h2>
+                <div class="alert" id="pfMsg" role="status" hidden></div>
+                <form id="pfForm" class="dash-card" novalidate>
+                    <div class="dash-photo">
+                        <span class="dash-avatar dash-avatar-xl" id="pfAvatar">S</span>
+                        <div><label class="btn btn-outline btn-sm" for="pfPhoto"><i class="bi bi-camera"></i> Change Photo</label><input type="file" id="pfPhoto" accept="image/png,image/jpeg,image/webp" hidden><small>JPG, PNG or WebP, up to 2 MB.</small></div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6"><div class="mb-3"><label class="form-label" for="pf-name">Full Name <span class="req">*</span></label><input class="form-control" id="pf-name" type="text" autocomplete="name" required><div class="invalid-feedback"></div></div></div>
+                        <div class="col-md-6"><div class="mb-3"><label class="form-label" for="pf-email">Email Address</label><input class="form-control" id="pf-email" type="email" readonly><div class="auth-hint">Your email is your login ID and cannot be changed here.</div><div class="invalid-feedback"></div></div></div>
+                        <div class="col-md-6"><div class="mb-3"><label class="form-label" for="pf-mobile">Mobile Number <span class="req">*</span></label><input class="form-control" id="pf-mobile" type="tel" inputmode="numeric" autocomplete="tel" required><div class="invalid-feedback"></div></div></div>
+                        <div class="col-md-6"><div class="mb-3"><label class="form-label" for="pf-address">Address <span class="text-muted">(optional)</span></label><input class="form-control" id="pf-address" type="text" autocomplete="street-address" maxlength="200"><div class="invalid-feedback"></div></div></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                </form>
+            </section>
+            <section data-panel="live" hidden><h2 class="dash-h2">Upcoming Live Classes</h2><div id="dLive"></div></section>
+            <section data-panel="recorded" hidden><h2 class="dash-h2">Recorded Lessons</h2><div id="dRec"></div></section>
+        </main>
+    </div>
+    <div class="modal fade" id="pwModal" tabindex="-1" aria-labelledby="pwTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered"><div class="modal-content enroll-modal">
+            <div class="modal-header"><h2 class="modal-title" id="pwTitle">Change <em>Password</em></h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+            <form id="pwForm" novalidate>
+                <div class="modal-body">
+                    <div class="alert alert-success" id="pwMsg" role="status" hidden></div>
+                    <div class="mb-3"><label class="form-label" for="pw-current">Current Password <span class="req">*</span></label><div class="auth-field"><input class="form-control" id="pw-current" type="password" autocomplete="current-password" required><button type="button" class="auth-toggle" data-toggle-pass aria-label="Show password" aria-pressed="false"><i class="bi bi-eye-slash"></i></button></div><div class="invalid-feedback"></div></div>
+                    <div class="mb-3"><label class="form-label" for="pw-new">New Password <span class="req">*</span></label><div class="auth-field"><input class="form-control" id="pw-new" type="password" autocomplete="new-password" required><button type="button" class="auth-toggle" data-toggle-pass aria-label="Show password" aria-pressed="false"><i class="bi bi-eye-slash"></i></button></div><div class="auth-hint">At least 8 characters, with a letter and a number.</div><div class="invalid-feedback"></div></div>
+                    <div class="mb-3"><label class="form-label" for="pw-confirm">Confirm New Password <span class="req">*</span></label><div class="auth-field"><input class="form-control" id="pw-confirm" type="password" autocomplete="new-password" required><button type="button" class="auth-toggle" data-toggle-pass aria-label="Show password" aria-pressed="false"><i class="bi bi-eye-slash"></i></button></div><div class="invalid-feedback"></div></div>
+                </div>
+                <div class="modal-footer"><button type="submit" class="btn btn-primary w-100">Update Password</button></div>
+            </form>
+        </div></div>
+    </div>
+    <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/glightbox/glightbox.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

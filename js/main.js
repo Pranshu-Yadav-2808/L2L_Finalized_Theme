@@ -304,17 +304,6 @@
     ctForm.querySelector('[data-send-mail]').addEventListener('click', function () { sendContact('mail'); });
   }
 
-  /* ---------- Admin login: UI only. No authentication is faked. ---------- */
-  var adminForm = document.getElementById('adminForm');
-  if (adminForm) {
-    adminForm.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var u = document.getElementById('ad-user'), pw = document.getElementById('ad-pass');
-      u.classList.toggle('is-invalid', !u.value.trim()); pw.classList.toggle('is-invalid', !pw.value);
-      document.getElementById('adminNotice').hidden = !(u.value.trim() && pw.value);
-    });
-  }
-
   updateBadge();
 
 })();

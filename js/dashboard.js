@@ -58,25 +58,40 @@
   $('dCourses').innerHTML = enr.length ? enr.map(card).join('') : none;
   $('dNext').innerHTML = live.length ? live.slice(0, 3).map(liveRow).join('') : empty('No upcoming classes yet.');
   list('dLive', live, liveRow, 'No upcoming classes yet.');
-  list('dRec', rec, function (x) { return row('bi-play-circle-fill', x.t, [x.c + ' · ' + x.d], btn('Watch')); }, 'No recorded lessons yet.');
+  list('dRec', rec
+    , function (x) {
+      return row('bi-play-circle-fill', x.t, [x.c + ' · ' + x.d], btn('Watch'));
+    }, 'No recorded lessons yet.');
   list('dProg', enr, function (e) {
     var done = Math.round(e.p / 10);
     return '<div class="dash-row"><i class="bi bi-graph-up-arrow"></i><div><strong>' + C[e.s][0] + '</strong><div class="progress" role="progressbar" aria-valuenow="' + e.p + '" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width:' + e.p + '%"></div></div><span>' + done + ' of 10 lessons completed · ' + e.p + '%</span></div><div class="dash-act"><button type="button" class="btn btn-primary btn-sm" data-tab="live">Continue</button></div></div>';
   }, 'You have not enrolled in any course yet.');
-  list('dAsg', asg, function (x) { return row('bi-clipboard-check-fill', x.t, [x.c, '<i class="bi bi-calendar-event"></i> ' + x.d], x.s ? badge('Submitted', 'sage') + btn('View') : badge('Pending', 'gold') + btn('Upload', 'primary')); }, 'No assignments yet.');
-  list('dQuiz', qz, function (x) { return row('bi-patch-question-fill', x.t, [x.c, x.m], x.s ? badge('Score 8/10', 'sage') + btn('Review') : badge('Not attempted', 'gold') + btn('Start Quiz', 'primary')); }, 'No quizzes yet.');
+  list('dAsg', asg,
+    function (x) {
+      return row('bi-clipboard-check-fill', x.t, [x.c, '<i class="bi bi-calendar-event"></i> ' + x.d], x.s ? badge('Submitted', 'sage') + btn('View') : badge('Pending', 'gold') + btn('Upload', 'primary'));
+    }, 'No assignments yet.');
+  list('dQuiz', qz, function (x) {
+    return row('bi-patch-question-fill', x.t, [x.c, x.m], x.s ? badge('Score 8/10', 'sage') + btn('Review') : badge('Not attempted', 'gold') + btn('Start Quiz', 'primary'));
+  }, 'No quizzes yet.');
   list('dCert', enr, function (e) {
     return e.p >= 100 ? row('bi-award-fill', C[e.s][0], ['Course completed'], badge('Earned', 'sage') + btn('Download', 'primary'))
       : row('bi-lock-fill', C[e.s][0] + ' – Certificate', ['Unlocks when you complete the course · ' + e.p + '% done'], badge('Locked', 'gray'));
   }, 'Enroll in a course to earn a certificate.');
-  list('dMat', mat, function (x) { return row('bi-file-earmark-pdf-fill', x.t, [x.c + ' · ' + x.m], btn('Download')); }, 'No study material yet.');
-  list('dAnn', ann, function (x) { return row('bi-megaphone-fill', x[0], [x[1], '<i class="bi bi-calendar-event"></i> ' + x[2]]); }, 'No announcements.');
+  list('dMat', mat, function (x) {
+    return row('bi-file-earmark-pdf-fill', x.t, [x.c + ' · ' + x.m], btn('Download'));
+  }, 'No study material yet.');
+  list('dAnn', ann, function (x) {
+    return row('bi-megaphone-fill', x[0], [x[1], '<i class="bi bi-calendar-event"></i> ' + x[2]]);
+  }, 'No announcements.');
 
   // ---- navigation
   function tab(n) {
     if (!document.querySelector('[data-panel="' + n + '"]')) { n = 'dashboard'; }
     document.querySelectorAll('[data-panel]').forEach(function (p) { p.hidden = p.getAttribute('data-panel') !== n; });
-    document.querySelectorAll('.dash-nav [data-tab]').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-tab') === n); });
+    document.querySelectorAll('.dash-nav [data-tab]').forEach(function (b) {
+      b.classList.toggle('active',
+        b.getAttribute('data-tab') === n);
+    });
     if (history.replaceState) { history.replaceState(null, '', location.pathname + location.search + (n === 'dashboard' ? '' : '#' + n)); }
   }
   function closeNav() { $('dashNav').classList.remove('open'); $('navOverlay').classList.remove('show'); }

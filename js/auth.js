@@ -38,7 +38,10 @@
   }
   function validate(form) {
     var first = null;
-    form.querySelectorAll('[data-rule]').forEach(function (i) { var e = check(i, form); setErr(i, e); if (e && !first) { first = i; } });
+    form.querySelectorAll('[data-rule]').forEach(function (i) {
+      var e = check(i, form); setErr(i, e);
+      if (e && !first) { first = i; }
+    });
     if (first) { first.focus(); }
     return !first;
   }

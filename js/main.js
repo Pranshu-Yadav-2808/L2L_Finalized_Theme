@@ -177,24 +177,40 @@
   /* ---------- L2L shop: cart (kept in the browser) + WhatsApp order request ---------- */
   var WA_NUMBER = '919054010707', CART_KEY = 'l2lCart', memCart = [];
   function getCart() {
-    try { var c = JSON.parse(localStorage.getItem(CART_KEY)); if (Array.isArray(c)) { memCart = c; } } catch (e) {}
+    try { var c = JSON.parse(localStorage.getItem(CART_KEY)); if (Array.isArray(c)) { memCart = c; } } catch (e) { }
     return memCart;
   }
-  function setCart(c) { memCart = c; try { localStorage.setItem(CART_KEY, JSON.stringify(c)); } catch (e) {} updateBadge(); }
+
+  function setCart(c) { memCart = c; try { localStorage.setItem(CART_KEY, JSON.stringify(c)); } catch (e) { } updateBadge(); }
   function cartTotal() { return getCart().reduce(function (n, i) { return n + i.qty; }, 0); }
   function updateBadge() {
     var n = cartTotal();
     document.querySelectorAll('.cart-count').forEach(function (b) { b.textContent = n; b.style.display = n ? '' : 'none'; });
     document.querySelectorAll('.cart-count-inline').forEach(function (b) { b.textContent = n ? '(' + n + ')' : ''; });
   }
-  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
-  function clampQty(v) { v = parseInt(v, 10); return isNaN(v) || v < 1 ? 1 : Math.min(v, 99); }
+  
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  }
+  function clampQty(v) {
+    v = parseInt(v, 10);
+    return isNaN(v) || v < 1 ? 1 : Math.min(v, 99);
+  }
 
   document.querySelectorAll('[data-add-to-cart]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var qEl = btn.dataset.qty ? document.querySelector(btn.dataset.qty) : null, qty = clampQty(qEl ? qEl.value : 1);
-      var cart = getCart().slice(), found = cart.filter(function (i) { return i.slug === btn.dataset.slug; })[0];
-      if (found) { found.qty = Math.min(found.qty + qty, 99); } else { cart.push({ slug: btn.dataset.slug, name: btn.dataset.name, img: btn.dataset.img, qty: qty }); }
+      var cart = getCart().slice(), found = cart.filter(function (i) {
+        return i.slug === btn.dataset.slug;
+      })[0];
+      if (found) {
+        found.qty = Math.min(found.qty + qty, 99);
+
+      }
+      else { cart.push({ slug: btn.dataset.slug, name: btn.dataset.name, img: btn.dataset.img, qty: qty }); }
       setCart(cart);
       var old = btn.innerHTML; btn.innerHTML = '<i class="bi bi-check2"></i> Added'; btn.disabled = true;
       setTimeout(function () { btn.innerHTML = old; btn.disabled = false; }, 1500);

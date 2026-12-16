@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -15,7 +16,9 @@
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com/">
     <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=Italianno&amp;display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=Italianno&amp;display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
     <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
     <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css">
@@ -23,58 +26,134 @@
     <link rel="stylesheet" href="assets/vendor/glightbox/glightbox.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body class="page-auth">
-    <div class="preloader" aria-hidden="true"><div class="preloader-spinner"></div></div>
+    <div class="preloader" aria-hidden="true">
+        <div class="preloader-spinner"></div>
+    </div>
     <main class="auth-split">
         <aside class="auth-visual">
-            <div class="auth-art"><img src="images/l2l/about-main.webp" alt="L2L Skin Cosmetology Academy" width="600" height="600"></div>
+            <div class="auth-art"><img src="images/l2l/about-main.webp" alt="L2L Skin Cosmetology Academy" width="600"
+                    height="600"></div>
             <h2>Welcome to <em>L2L</em><br>Skin Cosmetology Academy</h2>
             <p>Smarter Education for Modern Skin Professionals. Sign in to continue your learning journey with L2L.</p>
         </aside>
         <section class="auth-panel">
             <div class="auth-inner">
                 <div class="auth-top">
-                    <a href="index.html" class="auth-logo" aria-label="L2L Salon, Spa &amp; Institute – Home"><img src="images/logo-dark.png" alt="L2L Salon, Spa &amp; Institute" width="431" height="257"></a>
+                    <a href="index.html" class="auth-logo" aria-label="L2L Salon, Spa &amp; Institute – Home"><img
+                            src="images/logo-dark.png" alt="L2L Salon, Spa &amp; Institute" width="431"
+                            height="257"></a>
                     <a class="auth-link" href="index.html">Back to Home</a>
                 </div>
                 <div class="auth-card" id="authCard">
-                <div id="authMsg" class="alert" role="alert" hidden></div>
+                    <div id="authMsg" class="alert" role="alert" hidden></div>
 
-                <div data-view="login">
-                    <h2><em>Sign In to Your Account</em></h2>
-                    <p class="auth-sub">Welcome back! Please enter your details.</p>
-                    <form id="loginForm" novalidate>
-                        <div class="mb-3"><label class="form-label" for="lg-email">Email Address <span class="req">*</span></label><div class="auth-field"><input class="form-control" id="lg-email" type="email" data-rule="email" autocomplete="email" name="email" inputmode="email" required><i class="bi bi-envelope auth-icon" aria-hidden="true"></i></div><div class="invalid-feedback"></div></div>
-                        <div class="mb-3"><label class="form-label" for="lg-pass">Password <span class="req">*</span></label><div class="auth-field"><input class="form-control" id="lg-pass" type="password" data-rule="password" autocomplete="current-password" required><button type="button" class="auth-toggle" data-toggle-pass aria-label="Show password" aria-pressed="false"><i class="bi bi-eye-slash"></i></button></div><div class="invalid-feedback"></div></div>
-                        <div class="auth-row">
-                            <div class="form-check"><input class="form-check-input" type="checkbox" id="lg-remember"><label class="form-check-label" for="lg-remember">Remember Me</label></div>
-                            <a class="auth-link" href="https://wa.me/919054010707?text=Hello%20L2L%2C%20I%20forgot%20my%20account%20password%20and%20need%20help." target="_blank" rel="noopener">Forgot Password?</a>
-                        </div>
-                        <button class="btn btn-primary w-100" type="submit"><span class="btn-label">Login</span> <i class="bi bi-chevron-right"></i></button>
-                    </form>
-                    <p class="auth-switch">Don't have an account? <a class="auth-link" href="#register" data-show="register">Register</a></p>
-                </div>
+                    <div data-view="login">
+                        <h2><em>Sign In to Your Account</em></h2>
+                        <p class="auth-sub">Welcome back! Please enter your details.</p>
+                        <form id="loginForm" novalidate>
+                            <div class="mb-3"><label class="form-label" for="lg-email">Email Address <span
+                                        class="req">*</span></label>
+                                <div class="auth-field"><input class="form-control" id="lg-email" type="email"
+                                        data-rule="email" autocomplete="email" name="email" inputmode="email"
+                                        required><i class="bi bi-envelope auth-icon" aria-hidden="true"></i></div>
+                                <div class="invalid-feedback"></div>
+                            </div>
+                            <div class="mb-3"><label class="form-label" for="lg-pass">Password <span
+                                        class="req">*</span></label>
+                                <div class="auth-field"><input class="form-control" id="lg-pass" type="password"
+                                        data-rule="password" autocomplete="current-password" required><button
+                                        type="button" class="auth-toggle" data-toggle-pass aria-label="Show password"
+                                        aria-pressed="false"><i class="bi bi-eye-slash"></i></button></div>
+                                <div class="invalid-feedback"></div>
+                            </div>
+                            <div class="auth-row">
+                                <div class="form-check"><input class="form-check-input" type="checkbox"
+                                        id="lg-remember"><label class="form-check-label" for="lg-remember">Remember
+                                        Me</label></div>
+                                <a class="auth-link"
+                                    href="https://wa.me/919054010707?text=Hello%20L2L%2C%20I%20forgot%20my%20account%20password%20and%20need%20help."
+                                    target="_blank" rel="noopener">Forgot Password?</a>
+                            </div>
+                            <button class="btn btn-primary w-100" type="submit"><span class="btn-label">Login</span> <i
+                                    class="bi bi-chevron-right"></i></button>
+                        </form>
+                        <p class="auth-switch">Don't have an account? <a class="auth-link" href="#register"
+                                data-show="register">Register</a></p>
+                    </div>
 
-                <div data-view="register" hidden>
-                    <h2><em>Create Your Account</em></h2>
-                    <p class="auth-sub">Register to get started with L2L.</p>
-                    <form id="registerForm" novalidate>
-                        <div class="mb-3"><label class="form-label" for="rg-name">Full Name <span class="req">*</span></label><div class="auth-field"><input class="form-control" id="rg-name" type="text" data-rule="name" autocomplete="name" maxlength="80" required><i class="bi bi-person auth-icon" aria-hidden="true"></i></div><div class="invalid-feedback"></div></div>
-                        <div class="mb-3"><label class="form-label" for="rg-email">Email Address <span class="req">*</span></label><div class="auth-field"><input class="form-control" id="rg-email" type="email" data-rule="email" autocomplete="email" inputmode="email" required><i class="bi bi-envelope auth-icon" aria-hidden="true"></i></div><div class="invalid-feedback"></div></div>
-                        <div class="mb-3"><label class="form-label" for="rg-mobile">Mobile Number <span class="req">*</span></label><div class="auth-field"><input class="form-control" id="rg-mobile" type="tel" data-rule="mobile" autocomplete="tel" inputmode="numeric" placeholder="10-digit mobile number" required><i class="bi bi-telephone auth-icon" aria-hidden="true"></i></div><div class="invalid-feedback"></div></div>
-                        <div class="mb-3"><label class="form-label" for="rg-pass">Password <span class="req">*</span></label><div class="auth-field"><input class="form-control" id="rg-pass" type="password" data-rule="newpass" autocomplete="new-password" required><button type="button" class="auth-toggle" data-toggle-pass aria-label="Show password" aria-pressed="false"><i class="bi bi-eye-slash"></i></button></div><div class="auth-hint">At least 8 characters, with a letter and a number.</div><div class="invalid-feedback"></div></div>
-                        <div class="mb-3"><label class="form-label" for="rg-confirm">Confirm Password <span class="req">*</span></label><div class="auth-field"><input class="form-control" id="rg-confirm" type="password" data-rule="confirm" autocomplete="new-password" required><button type="button" class="auth-toggle" data-toggle-pass aria-label="Show password" aria-pressed="false"><i class="bi bi-eye-slash"></i></button></div><div class="invalid-feedback"></div></div>
-                        <button class="btn btn-primary w-100" type="submit"><span class="btn-label">Register</span> <i class="bi bi-chevron-right"></i></button>
-                    </form>
-                    <p class="auth-switch">Already have an account? <a class="auth-link" href="#" data-show="login">Sign In</a></p>
-                </div>
+                    <div data-view="register" hidden>
+                        <h2><em>Create Your Account</em></h2>
+                        <p class="auth-sub">Register to get started with L2L.</p>
+                        <form id="registerForm" novalidate>
+                            <div class="mb-3">
+                                <label class="form-label" for="rg-name">Full Name <span class="req">*</span></label>
+                                <div class="auth-field">
+                                    <input class="form-control" id="rg-name" type="text" data-rule="name"
+                                        autocomplete="name" maxlength="80" required>
+                                    <i class="bi bi-person auth-icon" aria-hidden="true"></i>
+                                </div>
+                                <div class="invalid-feedback"></div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="rg-email">Email Address <span
+                                        class="req">*</span></label>
+                                <div class="auth-field">
+                                    <input class="form-control" id="rg-email" type="email" data-rule="email"
+                                        autocomplete="email" inputmode="email" required>
+                                    <i class="bi bi-envelope auth-icon" aria-hidden="true"></i>
+                                </div>
+                                <div class="invalid-feedback"></div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="rg-mobile">Mobile Number <span
+                                        class="req">*</span></label>
+                                <div class="auth-field">
+                                    <input class="form-control" id="rg-mobile" type="tel" data-rule="mobile"
+                                        autocomplete="tel" inputmode="numeric" placeholder="10-digit mobile number"
+                                        required><i class="bi bi-telephone auth-icon" aria-hidden="true"></i>
+                                </div>
+                                <div class="invalid-feedback"></div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="rg-pass">Password <span class="req">*</span></label>
+                                <div class="auth-field">
+                                    <input class="form-control" id="rg-pass" type="password" data-rule="newpass"
+                                        autocomplete="new-password" required>
+                                    <button type="button" class="auth-toggle" data-toggle-pass
+                                        aria-label="Show password" aria-pressed="false">
+                                        <i class="bi bi-eye-slash"></i></button>
+                                </div>
+                                <div class="auth-hint">At least 8 characters, with a letter and a number.</div>
+                                <div class="invalid-feedback"></div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="rg-confirm">Confirm Password <span
+                                        class="req">*</span></label>
+                                <div class="auth-field">
+                                    <input class="form-control" id="rg-confirm" type="password" data-rule="confirm"
+                                        autocomplete="new-password" required>
+                                    <button type="button" class="auth-toggle" data-toggle-pass
+                                        aria-label="Show password" aria-pressed="false">
+                                        <i class="bi bi-eye-slash"></i></button>
+                                </div>
+                                <div class="invalid-feedback"></div>
+                            </div>
+                            <button class="btn btn-primary w-100" type="submit"><span class="btn-label">Register</span>
+                                <i class="bi bi-chevron-right"></i></button>
+                        </form>
+                        <p class="auth-switch">Already have an account? <a class="auth-link" href="#"
+                                data-show="login">Sign In</a></p>
+                    </div>
 
-                <div data-view="account" hidden>
-                    <h2><em>You're Signed In</em></h2>
-                    <p class="auth-sub">Logged in as <strong id="acctName"></strong><br><span id="acctEmail"></span></p>
-                    <a class="btn btn-primary w-100 mb-2" href="index.html">Continue</a>
-                    <button class="btn btn-outline w-100" type="button" id="logoutBtn">Sign Out</button>
-                </div>
+                    <div data-view="account" hidden>
+                        <h2><em>You're Signed In</em></h2>
+                        <p class="auth-sub">Logged in as <strong id="acctName"></strong><br><span id="acctEmail"></span>
+                        </p>
+                        <a class="btn btn-primary w-100 mb-2" href="index.html">Continue</a>
+                        <button class="btn btn-outline w-100" type="button" id="logoutBtn">Sign Out</button>
+                    </div>
                 </div>
             </div>
         </section>
@@ -86,4 +165,5 @@
     <script src="js/main.js"></script>
     <script src="js/auth.js"></script>
 </body>
+
 </html>

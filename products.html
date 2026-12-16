@@ -129,7 +129,8 @@
             </ol>
         </div>
     </section>
-    <section class="section">
+    
+    <!-- <section class="section">
         <div class="container">
             <div class="text-center mb-5" data-aos="fade-up"><span class="section-tag">L2L Product Range</span>
                 <h2 class="section-title">Products <em>by L2L</em></h2><span class="section-divider"></span>
@@ -205,7 +206,7 @@
                 </div>
 
 
-                <!-- <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="180">
+                <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="180">
                     <article class="product-card l2l-product">
                         <a href="product.html" class="product-img"
                             aria-label="View L2L Sun Protection Cream"><img
@@ -225,10 +226,410 @@
                             </div>
                         </div>
                     </article>
-                </div> -->
+                </div>
             </div>
         </div>
-    </section>
+    </section> -->
+
+    <section class="section products-section">
+    <div class="container">
+
+        <!-- Section Heading -->
+        <div class="text-center mb-5" data-aos="fade-up">
+            <span class="section-tag">L2L Product Range</span>
+            <h2 class="section-title">Products <em>by L2L</em></h2>
+            <span class="section-divider"></span>
+            <p class="text-muted mx-auto mt-3" style="max-width:620px;">
+                Explore our exclusive collection of professional skincare
+                and beauty products.
+            </p>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="product-search-wrapper mb-4">
+            <form class="product-search">
+                <i class="bi bi-search"></i>
+                <input type="search" placeholder="Search products, brands or categories...">
+                <button type="submit" class="btn btn-gold">Search</button>
+            </form>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- LEFT SIDEBAR -->
+            <div class="col-lg-3">
+
+                <aside class="product-filter-sidebar">
+
+                    <div class="filter-heading">
+                        <h3>Filters</h3>
+                        <a href="#">Clear All</a>
+                    </div>
+
+                    <!-- Categories -->
+                    <div class="filter-group">
+
+                        <h4>Categories</h4>
+
+                        <div class="filter-options">
+
+                            <label class="filter-option">
+                                <input type="checkbox">
+                                <span>All Products</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox">
+                                <span>Skin Care</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox">
+                                <span>Face Packs</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox">
+                                <span>Hair Care</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox">
+                                <span>Body Care</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox">
+                                <span>Professional Products</span>
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Subcategories -->
+                    <div class="filter-group">
+
+                        <h4>Subcategories</h4>
+
+                        <div class="filter-options">
+
+                            <label class="filter-option">
+                                <input type="checkbox">
+                                <span>Brightening</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox">
+                                <span>Anti-Aging</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox">
+                                <span>Anti-Acne</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox">
+                                <span>Sun Protection</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox">
+                                <span>Moisturizing</span>
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Price Filter -->
+                    <div class="filter-group">
+
+                        <h4>Price Range</h4>
+
+                        <div class="price-inputs">
+                            <input type="number" placeholder="Min ₹">
+                            <span>–</span>
+                            <input type="number" placeholder="Max ₹">
+                        </div>
+
+                        <div class="price-range">
+                            <input type="range" min="0" max="5000" value="2500">
+                        </div>
+
+                    </div>
+
+                    <!-- Brand Filter -->
+                    <div class="filter-group">
+
+                        <h4>Brands</h4>
+
+                        <div class="filter-options">
+
+                            <label class="filter-option">
+                                <input type="checkbox">
+                                <span>L2L Skin Care</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox">
+                                <span>YuvaVO</span>
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Availability -->
+                    <div class="filter-group">
+
+                        <h4>Availability</h4>
+
+                        <div class="filter-options">
+
+                            <label class="filter-option">
+                                <input type="checkbox">
+                                <span>In Stock</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox">
+                                <span>Out of Stock</span>
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+
+            <!-- RIGHT PRODUCT AREA -->
+            <div class="col-lg-9">
+
+                <!-- Toolbar -->
+                <div class="product-toolbar">
+
+                    <div class="product-results">
+                        <span>Showing <strong>1–4</strong> of <strong>4</strong> products</span>
+                    </div>
+
+                    <div class="product-sort">
+
+                        <label for="sortProducts">Sort By:</label>
+
+                        <select id="sortProducts">
+                            <option>Default Sorting</option>
+                            <option>Latest Products</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                            <option>Popularity</option>
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Product Grid -->
+                <div class="row g-4">
+
+                    <!-- Product 1 -->
+                    <div class="col-lg-6 col-md-6 col-xl-4">
+                        <article class="product-card l2l-product">
+
+                            <a href="product.html" class="product-img">
+                                <img src="images/products/yuvavo-brightening.webp"
+                                    alt="YuvaVO Brightening Bubble Face Pack"
+                                    loading="lazy">
+                            </a>
+
+                            <div class="product-body">
+
+                                <span class="product-brand">YuvaVO</span>
+
+                                <h3>
+                                    <a href="product.html">
+                                        YuvaVO Brightening Bubble Face Pack
+                                    </a>
+                                </h3>
+
+                                <p class="product-note">
+                                    <del class="text-muted me-2">₹699</del>
+                                    <strong class="text-danger">₹599</strong>
+                                </p>
+
+                                <div class="product-btns">
+
+                                    <button class="btn btn-primary btn-sm" type="button">
+                                        <i class="bi bi-bag-plus"></i> Add to Cart
+                                    </button>
+
+                                    <a href="product.html" class="btn btn-outline btn-sm">
+                                        <i class="bi bi-eye"></i> View
+                                    </a>
+
+                                </div>
+
+                            </div>
+                        </article>
+                    </div>
+
+
+                    <!-- Product 2 -->
+                    <div class="col-lg-6 col-md-6 col-xl-4">
+                        <article class="product-card l2l-product">
+
+                            <a href="product.html" class="product-img">
+                                <img src="images/products/yuvavo-anti-aging.webp"
+                                    alt="YuvaVO Anti-Aging Bubble Face Pack"
+                                    loading="lazy">
+                            </a>
+
+                            <div class="product-body">
+
+                                <span class="product-brand">YuvaVO</span>
+
+                                <h3>
+                                    <a href="product.html">
+                                        YuvaVO Anti-Aging Bubble Face Pack
+                                    </a>
+                                </h3>
+
+                                <p class="product-note">
+                                    <del class="text-muted me-2">₹699</del>
+                                    <strong class="text-danger">₹599</strong>
+                                </p>
+
+                                <div class="product-btns">
+
+                                    <button class="btn btn-primary btn-sm" type="button">
+                                        <i class="bi bi-bag-plus"></i> Add to Cart
+                                    </button>
+
+                                    <a href="product.html" class="btn btn-outline btn-sm">
+                                        <i class="bi bi-eye"></i> View
+                                    </a>
+
+                                </div>
+
+                            </div>
+                        </article>
+                    </div>
+
+
+                    <!-- Product 3 -->
+                    <div class="col-lg-6 col-md-6 col-xl-4">
+                        <article class="product-card l2l-product">
+
+                            <a href="product.html" class="product-img">
+                                <img src="images/products/yuvavo-anti-acne.webp"
+                                    alt="YuvaVO Anti-Acne Bubble Face Pack"
+                                    loading="lazy">
+                            </a>
+
+                            <div class="product-body">
+
+                                <span class="product-brand">YuvaVO</span>
+
+                                <h3>
+                                    <a href="product.html">
+                                        YuvaVO Anti-Acne Bubble Face Pack
+                                    </a>
+                                </h3>
+
+                                <p class="product-note">
+                                    <del class="text-muted me-2">₹699</del>
+                                    <strong class="text-danger">₹599</strong>
+                                </p>
+
+                                <div class="product-btns">
+
+                                    <button class="btn btn-primary btn-sm" type="button">
+                                        <i class="bi bi-bag-plus"></i> Add to Cart
+                                    </button>
+
+                                    <a href="product.html" class="btn btn-outline btn-sm">
+                                        <i class="bi bi-eye"></i> View
+                                    </a>
+
+                                </div>
+
+                            </div>
+                        </article>
+                    </div>
+
+
+                    <!-- Product 4 -->
+                    <!-- <div class="col-6 col-md-6 col-xl-4">
+                        <article class="product-card l2l-product">
+
+                            <a href="product.html" class="product-img">
+                                <img src="images/products/l2l-sun-protection-cream.webp"
+                                    alt="L2L Sun Protection Cream"
+                                    loading="lazy">
+                            </a>
+
+                            <div class="product-body">
+
+                                <span class="product-brand">L2L Skin Care</span>
+
+                                <h3>
+                                    <a href="product.html">
+                                        L2L Sun Protection Cream
+                                    </a>
+                                </h3>
+
+                                <p class="product-note">
+                                    <del class="text-muted me-2">₹699</del>
+                                    <strong class="text-danger">₹599</strong>
+                                </p>
+
+                                <div class="product-btns">
+
+                                    <button class="btn btn-primary btn-sm" type="button">
+                                        <i class="bi bi-bag-plus"></i> Add to Cart
+                                    </button>
+
+                                    <a href="product.html" class="btn btn-outline btn-sm">
+                                        <i class="bi bi-eye"></i> View
+                                    </a>
+
+                                </div>
+
+                            </div>
+                        </article>
+                    </div> -->
+
+                </div>
+
+
+                <!-- Pagination -->
+                <div class="product-pagination">
+
+                    <a href="#" class="pagination-btn disabled">
+                        <i class="bi bi-chevron-left"></i>
+                    </a>
+
+                    <a href="#" class="pagination-btn active">1</a>
+                    <a href="#" class="pagination-btn">2</a>
+                    <a href="#" class="pagination-btn">3</a>
+
+                    <a href="#" class="pagination-btn">
+                        <i class="bi bi-chevron-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
 
     <section class="section-sm bg-sand">
         <div class="container text-center" data-aos="fade-up">
